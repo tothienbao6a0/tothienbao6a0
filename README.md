@@ -7,7 +7,7 @@
 design engineer & studio artist based in nyc.
 
 **work**
-- design engineer intern, ramp · glass, mobile app, ramp.design · may – aug 2026
+- design engineer intern, ramp · ramp glass, ramp mobile app, ramp&#46;design · may – aug 2026
 - founding design engineer, relationship co. · date drop · jan – may 2026
 - design engineer intern, sagesure · ai & design systems · summer 2025
 - studio artist · 2018 – present
