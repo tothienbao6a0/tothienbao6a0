@@ -6,8 +6,16 @@
 
 design engineer & studio artist based in nyc.
 
-i’ve always been a maker. i fill sketchbooks with ideas, then come back to old pages and leave notes all over them. i work the same way: fast iterations, each one built on the last, always centered on the people using it.
+**work**
+- design engineer intern, ramp · glass, mobile app, ramp.design · may – aug 2026
+- founding design engineer, relationship co. · date drop · jan – may 2026
+- design engineer intern, sagesure · ai & design systems · summer 2025
+- studio artist · 2018 – present
 
-outside of work i play electric guitar, climb casually, (try to) run in the park in the mornings, and throw football on the lawn. one day i want to make my own music.
+**fellowships**
+- a16z design engineer fellow (first cohort)
+- riverside fellow
+- comma capital fellow
 
-fuel of choice: a black & white arizona iced tea from the bodega.
+**school**
+- columbia university · computer science & visual art
