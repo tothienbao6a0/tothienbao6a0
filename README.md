@@ -4,4 +4,4 @@
 
 ### hi, i’m bao
 
-design engineer & studio artist based in nyc.
+design engineer & studio artist.
