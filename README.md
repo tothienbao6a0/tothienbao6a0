@@ -16,6 +16,3 @@ design engineer & studio artist based in nyc.
 - a16z design engineer fellow (first cohort)
 - riverside fellow
 - comma capital fellow
-
-**school**
-- columbia university · computer science & visual art
