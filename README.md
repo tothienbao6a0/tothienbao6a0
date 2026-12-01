@@ -1,6 +1,6 @@
 <a href="https://baothiento.com/reaping"><img src="reaping.avif" alt="The Reaping: 48 bots drop into a meadow and fight to the death" width="100%"></a>
 
-<p align="center"><sub>↑ 48 bots. one meadow. one survivor. not a video, i made this game. <a href="https://baothiento.com/reaping">play it →</a></sub></p>
+<p align="center"><sub>48 bots. one meadow. one survivor.</sub></p>
 
 ```
   > whoami
